@@ -1,0 +1,8 @@
+{
+  "name": "Journey Mapper",
+  "description": "AI-powered customer journey mapping tool that visualizes experiences and proposes improvements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
